@@ -12,9 +12,9 @@
 
 **Design:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=figma" align="center"/></a>
 
-**Tools:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=androidstudio,git" align="center"/></a>
+**Tools:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=git,androidstudio,gradle" align="center"/></a>
 
-**Currently Learning:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=swift" align="center"/></a>
+**Currently Learning:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=swift,blender" align="center"/></a>
 
 &nbsp;
 
@@ -41,7 +41,7 @@
 
 <br>
 
-**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,sqlite,firebase,figma,androidstudio,git" align="center"/></a>
+**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,sqlite,firebase,figma,git,androidstudio,gradle" align="center"/></a>
 
 <br>
 
@@ -86,7 +86,7 @@
 
 <br>
 
-**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,firebase,androidstudio,git" align="center"/></a>
+**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,firebase,git,androidstudio,gradle" align="center"/></a>
 
 <br>
 
@@ -125,7 +125,7 @@
 
 <br>
 
-**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,firebase,androidstudio,git" align="center"/></a>
+**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=dart,flutter,firebase,git,androidstudio,gradle" align="center"/></a>
 
 <br>
 
@@ -164,7 +164,7 @@
 
 <br>
 
-**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=java,firebase,androidstudio,git" align="center"/></a>
+**Built With:** &nbsp;&nbsp; <a href="#"><img src="https://skillicons.dev/icons?i=java,firebase,git,androidstudio,gradle" align="center"/></a>
 
 <br>
 
